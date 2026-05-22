@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>🍏 SaaS</h2>
+
+        <p>Welcome {{ user }}</p>
+
+        <a href="/logout">
+            <button>Logout</button>
+        </a>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <div class="glass">
+            <h1>Dashboard</h1>
+            <p>System running like Apple iCloud 🚀</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

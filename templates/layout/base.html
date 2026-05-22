@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <div class="logo">🍏 Apple SaaS</div>
+
+        <div class="nav">
+            <a href="/dashboard">Dashboard</a>
+            <a href="/profile">Profile</a>
+            <a href="/settings">Settings</a>
+        </div>
+
+        <div class="userbox">
+            <p>Signed in as</p>
+            <strong>{{ user }}</strong>
+
+            <a href="/logout">
+                <button class="logout">Logout</button>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class="main">
+        {% block content %}{% endblock %}
+    </div>
+
+</div>
+
+</body>
+</html>
